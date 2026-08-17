@@ -1,37 +1,36 @@
 *{
-    margin: 0px;
-    padding: 0px;
+    padding: 0;
+    margin: 0;
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
 .linha{
     background-color: #FF1827;
-    display: flex;
-    gap: 20px;
-    flex-direction: row-reverse;
-    justify-content: flex-end;
     padding: 12px 120px;
+    display: flex;
     justify-content: end;
+   
 }
 
-.links-linha{
+
+.links-linhas{
     display: flex;
     gap: 20px;
 }
 
-.links-linha a{
+
+.links-linhas a {
     color: white;
     text-decoration: none;
     font-size: 14px;
 }
 
-.links-header a{
-    color: black;
-    font-weight: 700;
-    font-size: 18px;
-    text-decoration: none;
-}
+
+
+
+
 
 .header{
     padding: 20px 120px;
@@ -39,14 +38,25 @@
     justify-content: space-between;
     align-items: center;
     background-color: white;
+   
 }
 
-.links-header{
+
+.links-header {
     display: flex;
     gap: 40px;
 }
 
-.hero{
+
+.links-header a {
+    color: black;
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+
+.Hero{
     width: 100%;
     background-image: url(./assets/background-hero.png);
     height: 30vw;
@@ -54,52 +64,66 @@
     background-position: center;
 }
 
+
 h1{
-    font-size: 34;
     font-weight: 700;
+    font-size: 34px;
     text-align: center;
+
+
 }
+
 
 p{
     font-size: 16px;
     text-align: center;
     width: 980px;
-    margin: 0 auto;
+    margin: auto;
+
+
 }
+
 
 .first{
     margin-top: 80px;
     margin-bottom: 40px;
 }
 
+
 .second{
     margin-top: 60px;
     margin-bottom: 60px;
 }
 
+
 .cards{
     max-width: 720px;
     display: flex;
     margin: auto;
-    gap: 40px;
+    justify-content: space-between;
     justify-content: center;
+    gap: 40px;
+   
 }
+
 
 body{
     background-color: #EAEAEA;
+
+
 }
 
+
 .card{
-    width: 150px;
-    height: 150px;
+    width: 150PX;
+    height: 150PX;
     background-color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 10px;
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.288);
+    box-shadow: 5px 5px 10px black;
 }
-
 .banner{
     width: 980px;
     height: 400px;
@@ -112,11 +136,13 @@ body{
     justify-content: space-between;
 }
 
+
 .banner h2{
     color: white;
     font-size: 34px;
     width: 354px;
 }
+
 
 .banner p{
     color: white;
@@ -126,16 +152,18 @@ body{
     margin: initial;
 }
 
-.banner a{
+
+.banner a {
     background-color: white;
+    text-decoration: none;
     width: 260px;
     text-align: center;
-    padding: 10px 60px;
+    padding: 10px 60px ;
     color: black;
-    font-weight: 700;
     border-radius: 30px;
-    text-decoration: none;
+    font-weight: 700;
 }
+
 
 .footer{
     padding: 40px 120px;
@@ -144,26 +172,42 @@ body{
     justify-content: space-between;
 }
 
-.socials a{
-    width: 32px;
-    height: 32px;
+
+.socials{
     display: flex;
     gap: 20px;
 }
 
-.insta{
+
+.socials a {
+    width: 32px;
+    height: 32px;
+}
+
+
+.insta {
     background-image: url(./assets/faInstagram.png);
+    background-size: contain;
+    background-position: center;
 }
 
-.likedin{
+
+.linkedim{
     background-image: url(./assets/faLinkedin.png);
-
+    background-size: contain;
+    background-position: center;
 }
+
 
 .facebook{
     background-image: url(./assets/faFacebookSquare.png);
+    background-size: contain;
+    background-position: center;
 }
+
 
 .youtube{
     background-image: url(./assets/faYoutube.png);
+    background-size: contain;
+    background-position: center;
 }
